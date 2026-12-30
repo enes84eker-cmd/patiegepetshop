@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Pati Ege Petshop</title>
+<meta name="description" content="Pati Ege Petshop, Milas: mama, kum, oyuncak ve bakım ürünleri. Milas içi adrese servis. 5. siparişte hediye ürün.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Pati Ege Petshop">
+<meta property="og:description" content="Mama, kum ve oyuncak siparişini online ver. 5. siparişte hediye ürün kazan.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://enes84eker-cmd.github.io/patiegepetshop/paylas.jpg">
+<meta name="theme-color" content="#0b5fa5">
+<link rel="apple-touch-icon" href="ikon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0b5fa5;--deep:#083f70;--sky:#e6f1fa;--red:#d93a1c;--ink:#101820;--mute:#52606d;--line:#d9e2ea}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:128px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:500 16px/1.5 Montserrat,Arial,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}h1,h2,h3,p{margin:0}h1,h2{line-height:1.1;font-weight:800;letter-spacing:-.02em}h2{font-size:clamp(23px,3.4vw,34px)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--blue)}[hidden]{display:none!important}
+input,select,textarea{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+:focus-visible{outline:3px solid #ff9f43;outline-offset:2px}.ic{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border:0;border-radius:12px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;text-align:center}.b.o{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}
+.mute{color:var(--mute);font-size:14px}section{padding-block:clamp(22px,3.4vw,44px)}
+.im{display:block;aspect-ratio:1;background:#fff url(urunler.webp) 0 0/1200% 1200%;width:100%;mix-blend-mode:multiply}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--blue);color:#fff;position:sticky;top:0;z-index:5}header .w{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px 10px;padding-block:8px 10px}
+header img{width:44px;height:44px;display:block}header b{font-size:18px;font-weight:800;line-height:1.15}header b small{display:block;font-size:13px;font-weight:600}
+.ara{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;background:#fff;color:var(--blue);font-weight:700;text-decoration:none}
+#ara{grid-column:1/-1;min-height:46px;border:0;border-radius:23px;padding-inline:18px}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:6;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+nav a{height:62px;display:grid;place-content:center;justify-items:center;gap:2px;font-size:13px;font-weight:600;text-decoration:none;color:var(--mute);position:relative}
+nav a[aria-current]{color:var(--blue)}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav i{position:absolute;top:5px;left:calc(50% + 6px);background:var(--red);color:#fff;font:700 13px/20px Montserrat,Arial;min-width:20px;border-radius:10px;padding-inline:5px;text-align:center}
+@media(min-width:900px){header .w{grid-template-columns:auto auto 1fr auto auto}#ara{grid-column:3;grid-row:1}nav{position:static;border:0;background:none;display:flex;gap:6px;grid-row:1;grid-column:5}nav a,nav a[aria-current]{height:46px;color:#fff;padding-inline:10px;font-size:13px}nav a[aria-current]{background:var(--deep);border-radius:10px}nav svg{width:20px;height:20px}html{scroll-padding-top:80px}}
+@media(max-width:899px){body{padding-bottom:62px}}
+</style>
+<header><div class="w"><img src="logo.png" alt=""><b>Pati Ege Petshop<small>Milas içi adrese servis</small></b><a class="ara" href="tel:+905418506285"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 12l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Ara</a><input id="ara" type="search" placeholder="Mama, kum, oyuncak ara" aria-label="Ürün veya marka ara"><nav aria-label="Ana menü" id="nav"></nav></div></header>
+<main id="magaza">
+<style>
+.hero{background:linear-gradient(180deg,var(--blue),#1479c4);color:#fff;padding:0;overflow:hidden}.hero .w{display:grid;grid-template-columns:1.1fr 1fr;gap:10px;align-items:end;padding-top:18px}
+.hero h1{font-size:clamp(25px,4.6vw,50px)}.hero p{margin:8px 0 14px;font-size:clamp(14px,1.700vw,18px)}.hero .t{padding-bottom:clamp(16px,3vw,44px)}.hero img{width:100%;height:auto;max-width:430px;display:block;margin:0 auto -6px}
+.wave{display:block;width:100%;height:clamp(18px,3vw,36px)}
+.hiz{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:12px}.hiz a{display:grid;justify-items:center;gap:5px;padding:12px 4px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);font-weight:700;font-size:13px;text-align:center;line-height:1.2}.hiz .ic{color:var(--blue);width:26px;height:26px}.hiz a:first-child{background:var(--red);border-color:var(--red);color:#fff}.hiz a:first-child .ic{color:#fff}
+</style>
+<section class="hero"><div class="w"><div class="t"><h1>Mama bitmeden kapınızda</h1><p>Paket servis 00.00'a kadar açık.</p><a class="b" href="#urunler" data-git>Sipariş ver</a></div><img src="vitrin.webp" alt="Kedi ve köpek mamaları" width="900" height="560"></div>
+<svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12Q75 0 150 12T300 12 450 12 600 12 750 12 900 12 1050 12 1200 12V40H0Z" fill="#083f70"/><path d="M0 28Q75 14 150 28T300 28 450 28 600 28 750 28 900 28 1050 28 1200 28V40H0Z" fill="#fff"/></svg></section>
+<div class="w hiz"><a href="#urunler" data-git><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/></svg>Sipariş ver</a><a href="tel:+905418506285"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 12l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Mağazayı ara</a><a href="https://wa.me/905418506285"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.300-4A8 8 0 1 1 8.500 19z"/><path d="M9 9c0 3.500 2.500 6 6 6"/></svg>WhatsApp</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Milas+Pati+Ege+Petshop+Efeler+Cd.+84%2F2+Milas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg>Yol tarifi</a></div>
+<style>
+.cats{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-top:14px}.cats button{border:0;border-radius:16px;padding:8px 4px 10px;font-weight:700;font-size:13px;line-height:1.2;display:grid;justify-items:center;align-content:start;gap:4px;background:var(--c)}
+.cats button[aria-pressed=true]{outline:3px solid var(--blue);outline-offset:-1px}.cats .im{width:min(100%,104px);background-color:transparent}@media(max-width:760px){.cats{grid-template-columns:repeat(4,1fr);gap:8px}}
+.rh{display:flex;align-items:center;gap:8px;margin-bottom:12px}.rh h2{flex:1}.rh button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-weight:800;font-size:20px;line-height:1}
+.ray{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;overscroll-behavior-x:contain}.ray::-webkit-scrollbar{display:none}.ray .p{flex:0 0 clamp(158px,42vw,214px);scroll-snap-align:start}
+.p{border:1px solid var(--line);border-radius:18px;padding:8px 8px 10px;display:flex;flex-direction:column;gap:5px;background:#fff}.p .r{background:var(--sky);border-radius:12px;padding:8px;position:relative;overflow:hidden}.p .r u{position:absolute;left:8px;top:8px;background:var(--ink);color:#fff;text-decoration:none;font-size:13px;line-height:1;font-weight:700;border-radius:8px;padding:5px 8px;z-index:1}
+.p[data-a=Köpek] .r{background:#fff0dc}.p[data-a=Kedi] .r{background:#e6f1fa}.p[data-a=Kuş] .r{background:#fdf5c9}.p[data-a=Balık] .r{background:#d6f2f1}.p .im{background-color:transparent}
+.p em{font-style:normal;font-size:13px;font-weight:700;color:var(--blue);padding-inline:4px}.p h3{font-size:14px;line-height:1.35;font-weight:600;flex:1;padding-inline:4px}.p select{min-height:44px;padding:6px 8px;font-size:16px}.p .s{min-height:44px;display:flex;align-items:center;font-weight:600;font-size:15px;padding-inline:4px}
+.p .f{font-weight:800;padding-inline:4px}.p .f.y{font-weight:600;font-size:14px;color:var(--mute)}.p>button{min-height:44px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-weight:700}.p>button.ok{background:#1c7a3f}
+</style>
+<section style="padding-bottom:0"><div class="w"><h2>Ne arıyorsunuz?</h2><div class="cats" id="cats"></div></div></section>
+<section><div class="w"><div class="rh"><h2>Kedi mamaları</h2><button data-r="r1" data-y="-1" aria-label="Önceki kedi mamaları">‹</button><button data-r="r1" data-y="1" aria-label="Sonraki kedi mamaları">›</button></div><div class="ray" id="r1" tabindex="0" aria-label="Kedi mamaları"></div></div></section>
+<style>.dk{background:var(--deep);color:#fff}.dk .w{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}.dk p{margin:8px 0 14px;max-width:46ch}@media(max-width:620px){.dk .w{grid-template-columns:1fr}}
+.card{background:#fff;color:var(--ink);border-radius:16px;padding:16px;border:1px solid var(--line)}.st{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}.st span{aspect-ratio:1;border-radius:50%;border:2px dashed #9db4c8;display:grid;place-items:center;color:#68809a;font-weight:800;font-size:15px}
+.st span.on{background:var(--blue);border:2px solid var(--blue);color:#fff}.st span:last-child{border-color:var(--red);color:var(--red);font-size:13px}.st span.on:last-child{background:var(--red);color:#fff}.st svg{width:62%;fill:currentColor}</style>
+<section class="dk"><div class="w"><div><h2>5. siparişte hediye ürün kazanın</h2><p>Üye olun, her siparişte bir rozet toplayın. Kart dolunca hediyeniz gelir.</p><a class="b" href="#hesabim" id="uyeb">Üye ol</a></div><div class="card"><b>Pati kartı</b><div class="st" data-st="3"></div><p class="mute" style="margin:0">Örnek kart: 3 siparişten sonra</p></div></div></section>
+<section style="padding-bottom:0"><div class="w"><div class="rh"><h2>Köpek mamaları</h2><button data-r="r2" data-y="-1" aria-label="Önceki köpek mamaları">‹</button><button data-r="r2" data-y="1" aria-label="Sonraki köpek mamaları">›</button></div><div class="ray" id="r2" tabindex="0" aria-label="Köpek mamaları"></div></div></section>
+<style>.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px}.chips button{flex:none;min-height:44px;border-radius:22px;border:1.5px solid var(--line);background:#fff;padding:8px 16px;font-weight:600}.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.alt{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:12px}.alt select{width:auto;max-width:190px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px}@media(max-width:620px){.grid{grid-template-columns:1fr 1fr;gap:10px}}.dh{display:flex;margin:18px auto 0}</style>
+<section id="urunler"><div class="w"><h2 id="bas">Tüm ürünler</h2><div class="chips" id="chips"></div><div class="alt"><p class="mute" id="say" aria-live="polite"></p><select id="marka" aria-label="Marka"></select></div><div class="grid" id="grid"></div><button class="b o dh" id="dah">Daha fazla göster</button></div></section>
+</main>
+<style>.pg{max-width:760px}.li{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.q{display:flex;align-items:center;gap:4px}.q button{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-weight:800;font-size:18px}.q b{min-width:22px;text-align:center}
+form{display:grid;gap:12px;margin-top:18px}label{font-weight:700;font-size:15px;display:grid;gap:5px}.err{color:var(--red);font-weight:700}.box{background:var(--sky);border-radius:14px;padding:16px;margin-top:16px}.box p+p{margin-top:6px}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mail{background:#fff;border-radius:12px;padding:14px;margin-top:12px;border:1px solid var(--line)}.yb{background:var(--sky);border-radius:18px;padding:16px 12px;margin-top:18px}.yb h3{margin-bottom:10px}
+#toast{position:fixed;left:50%;bottom:78px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:12px;padding:12px 18px;font-weight:600;z-index:9;width:max-content;max-width:90vw}
+dialog{border:0;padding:0;color:var(--ink);background:#fff;width:100%;max-width:560px;border-radius:22px;max-height:88vh;overflow:auto}dialog::backdrop{background:rgba(6,32,58,.66)}@media(max-width:620px){dialog{margin:auto auto 0;max-width:100%;border-radius:22px 22px 0 0}}
+.dt{display:flex;gap:10px;align-items:center;position:sticky;top:0;background:#fff;padding:14px 16px 10px;z-index:2}.dt b{flex:1;font-size:18px;font-weight:800;line-height:1.25}.x{width:44px;height:44px;border:0;border-radius:50%;background:var(--sky);font-size:22px;line-height:1}.dg{padding:0 16px 14px}.dg .grid,.yb .grid{grid-template-columns:1fr 1fr;gap:10px}@media(min-width:621px){.yb .grid{grid-template-columns:repeat(4,1fr)}}
+.da{position:sticky;bottom:0;background:#fff;padding:12px 16px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:10px;z-index:2}.da .b{padding-inline:8px}
+#hos .u{background:var(--blue);color:#fff;padding:20px 20px 18px;display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;position:relative}#hos .u img{width:84px}#hos h2{font-size:25px;padding-right:28px}#hos .x{position:absolute;right:8px;top:8px;background:var(--deep);color:#fff}#hos .i{padding:14px 20px 20px;display:grid;gap:10px}</style>
+<main id="sepet" hidden><section><div class="w pg" id="vs"></div></section></main>
+<main id="kartim" hidden><section><div class="w pg" id="vk"></div></section></main>
+<main id="hesabim" hidden><section><div class="w pg" id="vh"></div></section></main>
+<style>footer{background:var(--deep);color:#fff;margin-top:20px}footer .w{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:26px;padding-block:32px}footer a{color:#fff}footer .m{display:flex;gap:14px;align-items:center}footer .m img{width:78px}footer h3{margin-bottom:8px;font-size:17px}footer .n{display:grid;gap:10px;margin-top:14px}footer .l{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}footer .l button{border:0;background:none;color:#fff;text-align:left;min-height:44px;padding:0;text-decoration:underline;text-underline-offset:3px;font-weight:600}footer .n .b.o{border-color:#fff}
+@media(max-width:760px){footer .w{grid-template-columns:1fr}footer .n{grid-template-columns:1fr 1fr}footer .n .b{padding-inline:8px;font-size:15px}}</style>
+<footer id="iletisim"><div class="w"><div><div class="m"><img src="logo.png" alt="Pati Ege Petshop"><div><b style="font-size:20px">Pati Ege Petshop</b><br>Milas'ta mama, kum, oyuncak ve bakım ürünleri</div></div></div>
+<div><h3>Mağazamız</h3><p>İsmet Paşa Mah. Efeler Cad. No: 84/2<br>48200 Milas/Muğla</p><p style="margin-top:8px">0541 850 62 85<br>Paket servis 00.00'a kadar</p><div class="n"><a class="b" href="https://www.google.com/maps/dir/?api=1&amp;destination=Milas+Pati+Ege+Petshop+Efeler+Cd.+84%2F2+Milas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg>Yol tarifi al</a><a class="b o" style="color:var(--blue)" href="tel:+905418506285"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 12l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Mağazayı ara</a><a class="b o" style="color:var(--blue)" href="https://wa.me/905418506285"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.300-4A8 8 0 1 1 8.500 19z"/><path d="M9 9c0 3.500 2.500 6 6 6"/></svg>WhatsApp</a><a class="b o" style="color:var(--blue)" href="https://www.instagram.com/milaspatiegepetshop"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.500"/></svg>Instagram</a></div></div>
+<div><h3>Kategoriler</h3><div class="l" id="fc"></div></div></div></footer>
+<dialog id="yd" aria-labelledby="yt"><div class="dt"><b id="yt"></b><button class="x" data-kapat aria-label="Kapat">×</button></div><div class="dg" id="yg"></div><div class="da"><button class="b o" data-kapat>Alışverişe devam</button><a class="b" href="#sepet" data-kapat>Sepete git</a></div></dialog>
+<dialog id="hos" aria-labelledby="ht"><div class="u"><img src="logo.png" alt=""><h2 id="ht">Üye ol, 5. siparişinde hediye ürün kazan</h2><button class="x" data-kapat aria-label="Kapat">×</button></div><div class="i"><div class="st" data-st="0" style="margin:0"></div><p>Her siparişte bir rozet. Beşinci rozette hediyeniz kapınızda.</p><a class="b" href="#hesabim" data-kapat>Üye ol</a><div class="two"><button class="b o" data-kapat data-git style="padding-inline:8px">Sipariş ver</button><a class="b o" style="padding-inline:8px" href="tel:+905418506285"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 12l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Mağazayı ara</a></div></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="urunler.js"></script>
+<script>{
+const U=window.URUNLER,$=i=>document.getElementById(i),H=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),lo=s=>s.toLocaleLowerCase('tr');
+const PAW='<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="5" cy="11" rx="2.2" ry="3"/><ellipse cx="9.4" cy="6" rx="2.3" ry="3.2"/><ellipse cx="14.6" cy="6" rx="2.3" ry="3.2"/><ellipse cx="19" cy="11" rx="2.2" ry="3"/><path d="M12 11c3.6 0 6.2 3.900 6.200 6.500 0 2.200-1.700 3.300-3.400 3.300-1.200 0-1.900-.5-2.800-.5s-1.600.5-2.800.5c-1.700 0-3.400-1.100-3.400-3.300C5.800 14.900 8.400 11 12 11z"/></svg>';
+let S={sepet:{},uye:null,sip:[],taslak:{}};try{S={...S,...JSON.parse(localStorage.patiege||'{}')}}catch{}
+const kay=()=>{try{localStorage.patiege=JSON.stringify(S)}catch{}rozet()};
+const tl=n=>n.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})+' TL',gun=t=>new Date(t).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
+const ad=p=>(p.b?p.b+' ':'')+p.n,bul=k=>{const[i,x]=k.split(':');const p=U.find(u=>u.id===i);return p&&p.s[x]?{p,b:p.s[x][0],f:p.s[x][1]}:null};
+let F={c:'',k:'',m:'',q:'',n:12},tt;
+const soyle=t=>{$('toast').textContent=t;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,2200)};
+const hay=(p,a)=>p.a===a||(p.a==='Kedi ve köpek'&&(a==='Kedi'||a==='Köpek'));
+const pulla=()=>document.querySelectorAll('[data-st]').forEach(e=>{const n=+e.dataset.st;e.innerHTML=[1,2,3,4,5].map(i=>`<span class="${i<=n?'on':''}" aria-label="${i}. sipariş${i<=n?', tamam':''}">${i<=n?PAW:i===5?'Hediye':i}</span>`).join('')});
+const im=(i,t)=>`<span class="im" ${t?`role="img" aria-label="${t}"`:'aria-hidden="true"'} style="background-position:${i%12/11*100}% ${Math.floor(i/12)/11*100}%"></span>`;
+const fy=f=>f==null?['Fiyat yakında','f y']:[tl(f),'f'];
+const etiket=p=>/yavru|kitten|starter/i.test(p.n)?'Yavru':/kısır|sterilised/i.test(p.n)?'Kısır':'';
+const urun=p=>{const[t,c]=fy(p.s[0][1]),e=etiket(p);return`<article class="p" data-id="${p.id}" data-a="${p.a}"><div class="r">${e?`<u>${e}</u>`:''}${im(p.i,H(ad(p)))}</div><em>${H(p.b||'Pati Ege')}</em><h3>${H(p.n)}</h3>${p.s.length>1?`<select aria-label="Gramaj seç">${p.s.map((s,i)=>`<option value="${i}">${H(s[0])}</option>`).join('')}</select>`:`<div class="s">${H(p.s[0][0])}</div>`}<div class="${c}">${t}</div><button data-ekle>Sepete ekle</button></article>`};
+// ---- kategoriler
+const K=(...k)=>p=>k.includes(p.k);
+const CT=[['Kedi',12,'#dbeafa',p=>hay(p,'Kedi')],['Köpek',98,'#ffe6c7',p=>hay(p,'Köpek')],['Kuş',133,'#fbf0ae',p=>hay(p,'Kuş')],['Balık',140,'#c8eeec',p=>hay(p,'Balık')],['Kedi kumu',69,'#e4def6',K('Kum ve tuvalet')],['Yatak ve oyuncak',70,'#ffd9de',K('Oyuncak ve aksesuar')],['Bakım ve vitamin',54,'#d5efda',K('Sağlık ve bakım')],['Tasma, kap ve ped',129,'#e9e2d6',K('Tasma ve gezdirme','Mama ve su kabı','Ped ve tuvalet')]];
+const kedi=n=>CT.find(c=>c[0]===n);
+function filtre(){$('cats').innerHTML=CT.map(([a,i,c])=>`<button data-c="${a}" style="--c:${c}" aria-pressed="${F.c===a}">${im(i)}${a}</button>`).join('');
+const A=U.filter(p=>!F.c||kedi(F.c)[3](p)),k=[...new Set(A.map(p=>p.k))];if(F.k&&!k.includes(F.k))F.k='';$('bas').textContent=F.c||'Tüm ürünler';$('chips').hidden=k.length<2;
+$('chips').innerHTML=['',...k].map(x=>`<button data-k="${x}" aria-pressed="${F.k===x}">${x||'Tümü'}</button>`).join('');
+const M=[...new Set(A.filter(p=>!F.k||p.k===F.k).map(p=>p.b).filter(Boolean))].sort((x,y)=>x.localeCompare(y,'tr'));if(F.m&&!M.includes(F.m))F.m='';
+$('marka').innerHTML='<option value="">Tüm markalar</option>'+M.map(m=>`<option ${m===F.m?'selected':''}>${H(m)}</option>`).join('');liste()}
+function liste(){const w=lo(F.q).split(/\s+/).filter(Boolean),L=U.filter(p=>(!F.c||kedi(F.c)[3](p))&&(!F.k||p.k===F.k)&&(!F.m||p.b===F.m)&&w.every(x=>lo(ad(p)+' '+p.k+' '+p.a).includes(x)));
+$('say').textContent=L.length?L.length+' ürün':'Bu aramaya uyan ürün yok. Başka bir kelime deneyin veya mağazaya yazın.';$('grid').innerHTML=L.slice(0,F.n).map(urun).join('');$('dah').hidden=L.length<=F.n;$('dah').textContent=`Daha fazla göster (${L.length-F.n})`}
+const ac=a=>{Object.assign(F,{c:a,k:'',m:'',q:'',n:12});$('ara').value='';filtre();urunlere()};
+const urunlere=()=>{if(location.hash&&location.hash!=='#magaza'){location.hash='magaza';setTimeout(()=>$('urunler').scrollIntoView(),80)}else $('urunler').scrollIntoView({behavior:'smooth'})};
+$('cats').onclick=e=>{const b=e.target.closest('button');if(b)ac(F.c===b.dataset.c?'':b.dataset.c)};
+$('fc').innerHTML=CT.map(c=>`<button data-c="${c[0]}">${c[0]}</button>`).join('');$('fc').onclick=e=>{if(e.target.dataset.c)ac(e.target.dataset.c)};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b){F.k=b.dataset.k;F.n=12;filtre()}};
+$('dah').onclick=()=>{F.n+=12;liste()};$('marka').onchange=e=>{F.m=e.target.value;F.n=12;liste()};
+$('ara').oninput=e=>{F.q=e.target.value;F.n=12;if(F.q&&F.c)F.c=F.k=F.m='';filtre();if(F.q)urunlere()};
+document.addEventListener('change',e=>{const c=e.target.closest('.p');if(!c||e.target.tagName!=='SELECT')return;const p=U.find(u=>u.id===c.dataset.id),[t,k]=fy(p.s[e.target.value][1]),f=c.querySelector('.f');f.textContent=t;f.className=k});
+// ---- yan ürünler
+const SIRA=['Yaş mama','Ödül','Kum ve tuvalet','Kuru mama','Yem','Sağlık ve bakım','Oyuncak ve aksesuar','Mama ve su kabı','Ped ve tuvalet','Tasma ve gezdirme'];
+function yan(ps){const an=[...new Set(ps.map(p=>p.a))],var_=new Set([...ps.map(p=>p.id),...Object.keys(S.sepet).map(k=>k.split(':')[0])]),et=new Set(ps.map(etiket).filter(Boolean)),ks=ps.map(p=>p.k),mk=ps.map(p=>p.b);
+const uy=q=>an.some(a=>a==='Kedi ve köpek'?/Kedi|Köpek/.test(q.a):hay(q,a)),mama=q=>/mama$/.test(q.k);
+const puan=q=>{const e=etiket(q);return(mama(q)&&(e&&!et.has(e)||et.has('Yavru')&&et.size===1&&/yetişkin/i.test(q.n))?-3:0)+(e&&et.has(e)?2:0)+(q.b&&mk.includes(q.b)?1:0)};
+const G=SIRA.filter(k=>!(k==='Kuru mama'&&ks.includes(k))).map(k=>U.filter(q=>q.k===k&&uy(q)&&!var_.has(q.id)&&puan(q)>-2).sort((x,y)=>puan(y)-puan(x))),o=[];
+for(let i=0;i<10&&o.length<10;i++)for(const g of G)if(g[i]&&o.length<10)o.push(g[i]);return o}
+const AN=ps=>{const a=[...new Set(ps.flatMap(p=>p.a==='Kedi ve köpek'?[]:[p.a]))];return a.length===1?a[0]:''};
+const yanHtml=(L,n,a)=>`<div class="grid">${L.slice(0,n).map(urun).join('')}</div>${L.length>n?'<button class="b o dh" data-cok>Daha fazla gör</button>':a?`<button class="b o dh" data-hep="${a}">Tüm ${lo(a)} ürünleri</button>`:''}`;
+const BAS={Kedi:'Kediniz için yanına bunlar da',Köpek:'Köpeğiniz için yanına bunlar da',Kuş:'Kuşunuz için yanına bunlar da',Balık:'Balığınız için yanına bunlar da'};
+let Y=null,sn=4;
+function yanAc(p){const L=yan([p]);if(!L.length)return soyle('Sepete eklendi');Y={L,a:AN([p])};$('yt').textContent='Sepete eklendi: '+ad(p);$('yg').innerHTML=`<h3 style="margin-bottom:10px">${BAS[Y.a]||'Yanına bunlar da'}</h3>`+yanHtml(L,4,Y.a);$('yd').showModal();$('yd').scrollTop=0}
+$('yg').addEventListener('click',e=>{if('cok'in e.target.dataset)$('yg').innerHTML=`<h3 style="margin-bottom:10px">${BAS[Y.a]||'Yanına bunlar da'}</h3>`+yanHtml(Y.L,10,Y.a)});
+function yanSepet(){const ps=kalem().map(x=>x.p),y=$('yan');if(!y)return;const L=yan(ps),a=AN(ps);if(L.length)y.innerHTML=`<div class="yb"><h3>${BAS[a]||'Yanına bunlar da'}</h3>${yanHtml(L,sn,a)}</div>`}
+$('vs').addEventListener('click',e=>{if('cok'in e.target.dataset){sn=10;yanSepet()}});
+document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
+if('ekle'in d){const c=t.closest('.p'),p=U.find(u=>u.id===c.dataset.id),k=p.id+':'+(c.querySelector('select')?.value||0);S.sepet[k]=(S.sepet[k]||0)+1;kay();
+if(t.closest('#vs')){sepet();soyle('Sepete eklendi')}else if(t.closest('dialog')){t.textContent='Eklendi';t.className='ok'}else yanAc(p)}
+if('kapat'in d)t.closest('dialog').close();if('git'in d){e.preventDefault();urunlere()}if(d.hep){$('yd').close();ac(d.hep)}});
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+// ---- kayan mamalar
+const kar=a=>{const g={};U.filter(p=>p.a===a&&p.k==='Kuru mama'&&p.i!==2).forEach(p=>(g[p.b]??=[]).push(p));const o=[],v=Object.values(g);for(let i=0;o.length<16&&i<9;i++)v.forEach(x=>x[i]&&o.length<16&&o.push(x[i]));return o};
+const kaydir=(r,y)=>{const w=r.firstElementChild.offsetWidth+12,son=r.scrollLeft+r.clientWidth>=r.scrollWidth-8;r.scrollTo({left:y>0&&son?0:r.scrollLeft+y*w,behavior:'smooth'})};
+const sakin=matchMedia('(prefers-reduced-motion:reduce)').matches;
+[['r1','Kedi'],['r2','Köpek']].forEach(([i,a],s)=>{const r=$(i);r.innerHTML=kar(a).map(urun).join('');let gor=false,dur=0;const bek=()=>dur=Date.now()+7000;
+['pointerdown','touchstart','wheel','keydown','focusin'].forEach(x=>r.parentNode.addEventListener(x,bek,{passive:true}));new IntersectionObserver(e=>gor=e[0].isIntersecting,{threshold:.5}).observe(r);
+r.addEventListener('keydown',e=>{const y={ArrowLeft:-1,ArrowRight:1}[e.key];if(y&&e.target===r){e.preventDefault();kaydir(r,y)}});
+if(!sakin)setInterval(()=>{if(gor&&!document.hidden&&Date.now()>dur&&!document.querySelector('dialog[open]'))kaydir(r,1)},2600+s*300)});
+document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>kaydir($(b.dataset.r),+b.dataset.y));
+// ---- sepet
+const kalem=()=>Object.entries(S.sepet).map(([k,n])=>({k,n,...bul(k)})).filter(x=>x.p);
+const kuru=L=>L.some(x=>x.p.k==='Kuru mama');
+function sepet(){const L=kalem(),bos=L.filter(x=>x.f==null).length,top=L.reduce((t,x)=>t+(x.f||0)*x.n,0),t={...S.uye,...S.taslak};
+$('vs').innerHTML=!L.length?`<h2>Sepetiniz boş</h2><p style="margin:12px 0 20px">Mama, kum veya oyuncak ekleyin, siparişinizi buradan verin.</p><a class="b" href="#magaza">Ürünlere bak</a>`:
+`<h2>Sepetim</h2>${L.map(x=>`<div class="li">${im(x.p.i)}<div><b style="font-size:15px">${H(ad(x.p))}</b><div class="mute">${H(x.b)} · ${fy(x.f)[0]}</div></div><div class="q" data-k="${x.k}"><button data-d="-1" aria-label="Azalt">−</button><b>${x.n}</b><button data-d="1" aria-label="Artır">+</button></div></div>`).join('')}
+<p style="margin-top:14px;font-weight:800;font-size:18px">Toplam: ${bos?(top?tl(top)+' + fiyatı girilmemiş '+bos+' ürün':'fiyatlar girilince hesaplanacak'):tl(top)}</p>
+<div id="yan"></div><form id="fs"><h3>Teslimat bilgileri</h3><label>Ad soyad<input id="ad" autocomplete="name" value="${H(t.ad)}" required></label><label>Telefon<input id="tel" type="tel" autocomplete="tel" value="${H(t.tel)}" required></label>
+<label>Teslimat<select id="tes"><option>Adrese servis</option><option ${t.tes==='Mağazadan teslim'?'selected':''}>Mağazadan teslim</option></select></label><label>Adres<textarea id="adr" rows="2" autocomplete="street-address">${H(t.adr)}</textarea></label>
+${kuru(L)?`<label>Kuru mama yaklaşık kaç günde biter?<select id="gun">${[['0','Hatırlatma istemiyorum'],['15','15 gün'],['30','30 gün'],['45','45 gün'],['60','60 gün'],['90','90 gün']].map(([v,y])=>`<option value="${v}" ${(t.gun||'30')===v?'selected':''}>${y}</option>`).join('')}</select><span class="mute">Bitmeden 5 gün önce hatırlatırız.</span></label>`:''}
+<label>Sipariş notu<input id="not" value="${H(t.not)}"></label><p class="err" id="es" role="alert" hidden></p><button class="b">Siparişi oluştur</button><p class="mute">Online ödeme henüz yok. Ödeme şekli mağazayla konuşulur.</p></form>`;yanSepet()}
+$('vs').addEventListener('click',e=>{const d=e.target.dataset.d;if(!d)return;const k=e.target.parentNode.dataset.k;S.sepet[k]+=+d;if(S.sepet[k]<1)delete S.sepet[k];kay();sepet()});
+$('vs').addEventListener('input',e=>{if(e.target.id){S.taslak[e.target.id]=e.target.value;kay()}});
+$('vs').addEventListener('submit',e=>{e.preventDefault();const g=i=>$(i)?.value.trim()||'',er=m=>{$('es').textContent=m;$('es').hidden=false};
+if(g('tel').replace(/\D/g,'').length<10)return er('Telefon numarasını 10 veya 11 hane yazın.');if(g('tes')==='Adrese servis'&&g('adr').length<8)return er('Adrese servis için açık adresinizi yazın.');
+const L=kalem(),z=Date.now(),o={no:'PE'+String(z).slice(-6),z,ad:g('ad'),tel:g('tel'),tes:g('tes'),adr:g('adr'),not:g('not'),gun:+g('gun'),L:L.map(x=>({k:x.k,n:x.n,a:ad(x.p),b:x.b,f:x.f})),mama:L.filter(x=>x.p.k==='Kuru mama').map(x=>ad(x.p))};
+S.sip.unshift(o);S.uye={...S.uye,ad:o.ad,tel:o.tel,adr:o.adr||S.uye?.adr};S.sepet={};S.taslak={};kay();bitti(o);scrollTo(0,0)});
+const wa=o=>'https://wa.me/905418506285?text='+encodeURIComponent(`Yeni sipariş ${o.no}\n`+o.L.map(x=>`${x.n} x ${x.a}, ${x.b}`).join('\n')+`\n\n${o.ad}, ${o.tel}\n${o.tes}${o.adr?': '+o.adr:''}${o.not?'\nNot: '+o.not:''}`);
+const dol=()=>S.sip.length?((S.sip.length-1)%5)+1:0;
+function bitti(o){$('vs').innerHTML=`<h2>Son adım: siparişi mağazaya gönderin</h2><p style="margin:12px 0 18px">${o.no} numaralı siparişiniz hazır. Aşağıdaki düğme WhatsApp'ta hazır mesajı açar, göndere bastığınızda mağazaya ulaşır.</p><a class="b" href="${wa(o)}">WhatsApp'tan gönder</a><div class="card" style="margin-top:22px"><b>${dol()===5?'Kartınız doldu, ödülünüzü kazandınız':dol()+'. rozet eklendi'}</b><div class="st" data-st="${dol()}"></div><a href="#kartim">Kartımı aç</a></div>`;pulla()}
+// ---- kart
+function kart(){const n=S.sip.length,d=dol(),k=Math.floor(n/5);$('vk').innerHTML=`<h2>Pati kartım</h2><div class="card" style="margin-top:18px"><b>${H(S.uye?.ad||'Misafir')}</b><div class="st" data-st="${d}"></div><p>${d===5?'Kart doldu. Ödülünüz bir sonraki teslimatta.':d?`Ödüle ${5-d} sipariş kaldı.`:'İlk siparişinizle ilk rozeti kazanın.'}</p></div><div class="box"><p><b>5. sipariş ödülü</b></p><p>Mama, oyuncak veya indirim kuponu. Hangisi olacağını mağaza belirleyecek.</p>${k?`<p>Kazandığınız ödül: ${k}</p>`:''}</div>${n?'':'<p style="margin-top:20px"><a class="b" href="#magaza">Ürünlere bak</a></p>'}`;pulla()}
+// ---- hesap
+function hesap(){const u=S.uye||{},r=S.sip.filter(o=>o.gun&&o.mama.length).map(o=>({o,t:o.z+(o.gun-5)*864e5}));
+$('vh').innerHTML=`<h2>${u.uye?'Merhaba '+H(u.ad.split(' ')[0]):'Üye olun, 5. siparişte hediye kazanın'}</h2>${u.uye?'':'<div class="card" style="margin-top:16px"><div class="st" data-st="0" style="margin:0"></div></div>'}
+<form id="fh"><label>Ad soyad<input id="had" autocomplete="name" value="${H(u.ad)}" required></label><label>Telefon<input id="htel" type="tel" autocomplete="tel" value="${H(u.tel)}" required></label><label>E-posta<input id="hma" type="email" autocomplete="email" value="${H(u.mail)}" required></label><label>Adres<textarea id="hadr" rows="2">${H(u.adr)}</textarea></label>
+<div class="two"><label>Dostunuzun adı<input id="hpa" value="${H(u.pa)}"></label><label>Türü<select id="hpt">${['Kedi','Köpek','Kuş','Balık'].map(x=>`<option ${x===u.pt?'selected':''}>${x}</option>`).join('')}</select></label></div><button class="b">${u.uye?'Bilgileri kaydet':'Üye ol'}</button></form>
+<h3 style="margin-top:32px">Mama hatırlatmaları</h3>${r.length?r.map(({o,t})=>`<div class="box"><p><b>${H(o.mama.join(', '))}</b></p><p>Hatırlatma günü: ${gun(t)}</p><details><summary style="min-height:44px;padding-top:10px;font-weight:700">Gidecek mesajı gör</summary><div class="mail"><b>${H(u.pa||'Dostunuzun')}${u.pa?' için':''} mama${u.pa?'':'sı'} bitmek üzere</b><p>Merhaba ${H((u.ad||'').split(' ')[0])}, ${gun(o.z)} tarihinde aldığınız mama yaklaşık 5 gün içinde bitecek. Aynı siparişi tek dokunuşla tekrarlayabilirsiniz.</p></div></details><button class="b o" data-t="${o.no}">Aynısını sepete ekle</button></div>`).join(''):'<p class="mute" style="margin-top:6px">Kuru mama siparişi verince burada bitiş hatırlatması görünür.</p>'}
+<h3 style="margin-top:32px">Siparişlerim</h3>${S.sip.length?S.sip.map(o=>`<div class="box"><p><b>${o.no}</b> · ${gun(o.z)}</p><p>${o.L.map(x=>`${x.n} x ${H(x.a)}, ${H(x.b)}`).join('<br>')}</p><p><a href="${wa(o)}">WhatsApp'tan gönder</a></p><button class="b o" data-t="${o.no}">Tekrar sipariş ver</button></div>`).join(''):'<p class="mute" style="margin-top:6px">Henüz siparişiniz yok.</p>'}
+<div class="box"><p><b>Deneme sürümü</b></p><p>Üyelik ve siparişler şimdilik yalnız bu cihazda durur. Bildirim ve mail gönderimi henüz açık değil.</p><button class="b o" id="sil" style="margin-top:10px">Deneme kayıtlarını sil</button></div>`;pulla()}
+$('vh').addEventListener('submit',e=>{e.preventDefault();const g=i=>$(i).value.trim();S.uye={uye:1,ad:g('had'),tel:g('htel'),mail:g('hma'),adr:g('hadr'),pa:g('hpa'),pt:g('hpt')};kay();hesap();soyle('Kaydedildi')});
+$('vh').addEventListener('click',e=>{if(e.target.id==='sil'){S={sepet:{},uye:null,sip:[],taslak:{}};kay();hesap();soyle('Kayıtlar silindi')}const o=S.sip.find(x=>x.no===e.target.dataset.t);if(o){o.L.forEach(x=>{if(bul(x.k))S.sepet[x.k]=(S.sepet[x.k]||0)+x.n});kay();location.hash='sepet'}});
+// ---- gezinme
+const N=[['magaza','Mağaza','<path d="M4 10v10h16V10M3 10l2-6h14l2 6zM10 20v-6h4v6"/>'],['sepet','Sepet','<path d="M3 4h3l2 11h10l2-8H7"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/>'],['kartim','Kartım','<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/>'],['hesabim','Hesabım','<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>']];
+function rozet(){const h=N.some(n=>n[0]===location.hash.slice(1))?location.hash.slice(1):'magaza',c=Object.values(S.sepet).reduce((a,b)=>a+b,0);$('nav').innerHTML=N.map(([i,t,s])=>`<a href="#${i}" ${i===h?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${s}</svg>${t}${i==='sepet'&&c?`<i>${c}</i>`:''}</a>`).join('');$('uyeb').textContent=S.uye?.uye?'Kartımı gör':'Üye ol';$('uyeb').href=S.uye?.uye?'#kartim':'#hesabim';return h}
+function git(){const h=rozet();N.forEach(n=>$(n[0]).hidden=n[0]!==h);({sepet,kartim:kart,hesabim:hesap})[h]?.();scrollTo(0,0)}
+addEventListener('hashchange',git);filtre();pulla();git();
+if(!S.uye?.uye&&!S.hos&&$('magaza').hidden===false){$('hos').showModal();S.hos=1;kay()}
+}</script></body></html>
