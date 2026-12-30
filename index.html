@@ -104,7 +104,7 @@ dialog{border:0;padding:0;color:var(--ink);background:#fff;width:100%;max-width:
 const U=window.URUNLER,$=i=>document.getElementById(i),H=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),lo=s=>s.toLocaleLowerCase('tr');
 const PAW='<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="5" cy="11" rx="2.2" ry="3"/><ellipse cx="9.4" cy="6" rx="2.3" ry="3.2"/><ellipse cx="14.6" cy="6" rx="2.3" ry="3.2"/><ellipse cx="19" cy="11" rx="2.2" ry="3"/><path d="M12 11c3.6 0 6.2 3.900 6.200 6.500 0 2.200-1.700 3.300-3.400 3.300-1.200 0-1.900-.5-2.800-.5s-1.600.5-2.800.5c-1.700 0-3.400-1.100-3.400-3.300C5.800 14.900 8.400 11 12 11z"/></svg>';
 // MAIL_HAZIR: doğrulama maili bağlanınca true yapılır, üyelik sunucuya geçer
-const MAIL_HAZIR=false,API='https://lpfkrdcbbpgdyjdcexwu.supabase.co',ANAHTAR='sb_publishable_fWvZRbiKcut8fiUsO0ZiGg_7LwebSEn';let sb=null,hf='',AY={ilk:15,dogum:0,hediye:''},SI={oran:0,tur:''};
+const MAIL_HAZIR=true,API='https://lpfkrdcbbpgdyjdcexwu.supabase.co',ANAHTAR='sb_publishable_fWvZRbiKcut8fiUsO0ZiGg_7LwebSEn';let sb=null,hf='',AY={ilk:15,dogum:0,hediye:''},SI={oran:0,tur:''};
 let S={sepet:{},uye:null,sip:[],taslak:{}};try{S={...S,...JSON.parse(localStorage.patiege||'{}')}}catch{}
 const kay=()=>{try{localStorage.patiege=JSON.stringify(S)}catch{}rozet()};
 const tl=n=>n.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})+' TL',gun=t=>new Date(t).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
